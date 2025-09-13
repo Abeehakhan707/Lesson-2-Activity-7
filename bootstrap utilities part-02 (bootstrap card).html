@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Creative Cards: Galaxy & Heavy Bikes</title>
+<style>
+  body {
+    background: #121212;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 40px;
+    color: #eee;
+  }
+
+  /* Galaxy & Space Card */
+  .card-galaxy {
+    background: radial-gradient(circle at center, #0b0c1c, #1f2449, #0b0c1c);
+    border-radius: 16px;
+    width: 320px;
+    box-shadow:
+      0 0 30px #5654d2,
+      0 0 60px #9c88ff inset,
+      0 0 20px #a694ff;
+    overflow: hidden;
+    position: relative;
+    color: #dcd6f7;
+    transition: transform 0.3s ease;
+  }
+
+  .card-galaxy:hover {
+    transform: scale(1.05);
+  }
+
+  .card-galaxy .image {
+    background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=600&q=80') center/cover no-repeat;
+    height: 180px;
+    position: relative;
+  }
+
+  /* Star sparkle effect */
+  .card-galaxy .image::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    width: 100%;
+    height: 100%;
+    background:
+      radial-gradient(2px 2px at 50% 20%, white, transparent),
+      radial-gradient(1.5px 1.5px at 80% 70%, white, transparent),
+      radial-gradient(1px 1px at 30% 40%, white, transparent);
+    opacity: 0.8;
+    pointer-events: none;
+  }
+
+  .card-galaxy .content {
+    padding: 20px;
+  }
+
+  .card-galaxy .title {
+    font-size: 1.7rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 1.2px;
+    text-shadow: 0 0 6px #8b85ff;
+  }
+
+  .card-galaxy .description {
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #c9c9f5cc;
+  }
+
+  .card-galaxy .button {
+    margin-top: 20px;
+    display: inline-block;
+    padding: 10px 24px;
+    background: #6a5acd;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1.1px;
+    cursor: pointer;
+    box-shadow: 0 0 12px #8a7aff;
+    transition: background 0.3s ease;
+    text-decoration: none;
+  }
+
+  .card-galaxy .button:hover {
+    background: #9277ff;
+  }
+</style>
+</head>
+<body>
+
+  <div class="card-galaxy">
+    <div class="image"></div>
+    <div class="content">
+      <h2 class="title">Explore the Galaxy</h2>
+      <p class="description">Dive into the wonders of the cosmos, from sparkling stars to mysterious nebulae beyond our imagination.</p>
+      <a href="#" class="button">Discover More</a>
+    </div>
+  </div>
+</body>
+</html>
+
+
+
+
+
+
